@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duck Chat | Eng Wellbeing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index2.html" class="nav-logo">&lt;EngiWell/&gt;</a>
+    <a href="index2.html" class="nav-link">Home</a>
+    <a href="timer.html" class="nav-link">Timer</a>
+    <a href="journal.html" class="nav-link">Journal</a>
+    <a href="duck.html" class="nav-link">Duck</a>
+  </nav>
+
+  <main class="layout-centered">
+    <!-- Rubber Duck Debugger (Life edition) -->
+    <section class="card" id="duck-card">
+      <h2><span aria-hidden="true" style="font-size: 1.8rem">🦆</span> Rubber Duck Debugger</h2>
+      <p style="color: var(--text-muted); margin-bottom: 2rem; font-size: 1rem;">Explain your life bugs to the duck. The duck judges silently, but it's here to help you debug your burnout.</p>
+      
+      <div id="chat-container">
+        <div class="message duck-msg">🦆 <strong>Rubber Duck:</strong> Quack! (What's on your mind? Tell me everything.)</div>
+      </div>
+      
+      <div class="chat-input-wrapper">
+        <input type="text" id="duck-input" placeholder="Type your problem here... e.g. 'I don't understand pointers...'">
+        <button id="duck-btn">Send to Duck</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

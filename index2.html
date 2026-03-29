@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Eng Wellbeing</title>
+  <meta name="description" content="A mental wellbeing space designed for engineering students. Hack your stress away.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index2.html" class="nav-logo">&lt;EngiWell/&gt;</a>
+    <a href="index2.html" class="nav-link">Home</a>
+    <a href="timer.html" class="nav-link">Timer</a>
+    <a href="journal.html" class="nav-link">Journal</a>
+    <a href="duck.html" class="nav-link">Duck</a>
+  </nav>
+
+  <main>
+    <div class="layout-home">
+      <!-- 70% Quote Section -->
+      <section class="card quote-card">
+        <div id="quote-text" class="quote-text">"It's not a bug. It's an undocumented feature."</div>
+        <div id="quote-author" class="quote-author">- Anonymous Developer</div>
+      </section>
+
+      <!-- 30% Bare Minimum Tracker -->
+      <section class="card" id="tracker-card">
+        <h2><span aria-hidden="true" style="font-size: 1.5rem">🔋</span> Bare Minimum</h2>
+        <p style="color: var(--text-muted); margin-bottom: 2rem; font-size: 0.9rem;">Human maintenance logic:</p>
+        
+        <ul class="tracker-list">
+          <li class="tracker-item">
+            <input type="checkbox" id="task-water">
+            <label for="task-water">Hydrated</label>
+          </li>
+          <li class="tracker-item">
+            <input type="checkbox" id="task-grass">
+            <label for="task-grass">Touched Grass</label>
+          </li>
+          <li class="tracker-item">
+            <input type="checkbox" id="task-sleep">
+            <label for="task-sleep">Slept > 4 hours</label>
+          </li>
+        </ul>
+
+        <div class="achievement" id="achievement">
+          🏆 Status 200: OK
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

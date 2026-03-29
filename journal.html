@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal | Eng Wellbeing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index2.html" class="nav-logo">&lt;EngiWell/&gt;</a>
+    <a href="index2.html" class="nav-link">Home</a>
+    <a href="timer.html" class="nav-link">Timer</a>
+    <a href="journal.html" class="nav-link">Journal</a>
+    <a href="duck.html" class="nav-link">Duck</a>
+  </nav>
+
+  <main class="layout-centered">
+    <!-- Compile Errors Rant Journal -->
+    <section class="card" id="rant-card">
+      <h2><span aria-hidden="true" style="font-size: 1.5rem">🗑️</span> Rant Journal</h2>
+      <p style="color: var(--text-muted); margin-bottom: 2rem; font-size: 1rem;">Why write in a diary when you can write it down, git commit, and permanently push your frustrations to /dev/null?</p>
+      
+      <div class="rant-wrapper">
+        <textarea id="rant-input" placeholder="e.g. Why is there a syntax error on line 54 when the file only has 53 lines?! Just let it out..."></textarea>
+        <button id="rant-btn" class="btn-danger">git commit & push to /dev/null</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

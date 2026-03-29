@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timer | Eng Wellbeing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index2.html" class="nav-logo">&lt;EngiWell/&gt;</a>
+    <a href="index2.html" class="nav-link">Home</a>
+    <a href="timer.html" class="nav-link">Timer</a>
+    <a href="journal.html" class="nav-link">Journal</a>
+    <a href="duck.html" class="nav-link">Duck</a>
+  </nav>
+
+  <main class="layout-centered">
+    <!-- Breathing Tool Card -->
+    <section class="card" id="breathing-card">
+      <h2><span aria-hidden="true" style="font-size: 1.8rem">❄️</span> Graceful Degradation</h2>
+      <p style="color: var(--text-muted); margin-bottom: 2rem; font-size: 1rem;">Throttle your internal CPU usage to prevent thermal events. Close your eyes and follow the 4-7-8 breathing protocol.</p>
+      
+      <div class="breathing-circle-container">
+        <div class="breathing-circle" id="breathing-circle">
+          <div class="breathing-disc" id="breathing-disc"></div>
+        </div>
+        <div class="breathing-status" id="breathing-status">Ready to initialize.</div>
+      </div>
+      
+      <button id="breathe-btn" style="align-self: center; margin-top: 1rem;">Init Throttling</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
